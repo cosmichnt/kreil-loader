@@ -1,0 +1,71 @@
+{
+  "kind": "store",
+  "serial": 17,
+  "items": [
+    {
+      "id": "auto-accept",
+      "name": "Auto Accept",
+      "author": "cosmic",
+      "use": "champ-select",
+      "description": "Accepts the match for you as soon as it is found. You can still decline it afterwards.",
+      "version": "1.0.3",
+      "updated": "2026-12-23",
+      "size": 392657,
+      "sha256": "238fbfdc001eef9a3fa5e534e829261c855f0a5aff5bf546a9610a6907dfc149",
+      "file": "auto-accept-238fbfdc001e.zip",
+      "picture": "auto-accept-0af5ec498b5d.png"
+    },
+    {
+      "id": "satoko-moonlight",
+      "name": "Satoko Moonlight",
+      "author": "cosmic",
+      "use": "theme",
+      "description": "Satoko under the moon: night, rain and fireflies in every part of the client.",
+      "version": "1.0.2",
+      "updated": "2026-12-23",
+      "size": 49313982,
+      "sha256": "94a34f31077b86975b7ebb5f063b6dcd73aa3859a9fb82d2f5e8f00c746b6a72",
+      "file": "satoko-moonlight-94a34f31077b.zip",
+      "picture": "satoko-moonlight-26606d00bf6e.png"
+    },
+    {
+      "id": "auto-honor",
+      "name": "Auto Honor",
+      "author": "cosmic",
+      "use": "tools",
+      "description": "Honors a teammate for you after a match, a friend if there is one or whoever played best, and goes on. A box in the lobby skips the honor instead.",
+      "version": "1.1.0",
+      "updated": "2026-12-26",
+      "size": 540300,
+      "sha256": "2d76abaf36d5ebfd483555b3570aef5d755d27232864dab6987e8b27502ac8be",
+      "file": "auto-honor-2d76abaf36d5.zip",
+      "picture": "auto-honor-ff1e6bbccc00.png"
+    },
+    {
+      "id": "auto-pick-ban",
+      "name": "Auto Pick and Ban",
+      "author": "cosmic",
+      "use": "champ-select",
+      "description": "Picks and bans the champions you choose for each role, on its own.",
+      "version": "1.0.6",
+      "updated": "2026-12-26",
+      "size": 363544,
+      "sha256": "0bddb7b9d51132195cd25726a835402da8ae51ddfa27307348a3587c6ff57c0d",
+      "file": "auto-pick-ban-0bddb7b9d511.zip",
+      "picture": "auto-pick-ban-c0ba48664131.png"
+    },
+    {
+      "id": "streamer-mode",
+      "name": "Streamer Mode",
+      "author": "cosmic",
+      "use": "tools",
+      "description": "Blurs your name and everyone else\u0027s in the client. Ctrl\u002BK has invented names or random letters instead.",
+      "version": "1.0.4",
+      "updated": "2026-12-26",
+      "size": 430798,
+      "sha256": "e7547aede6949addb690f0bb472fa93991f95569ba3da50ed60e6fca19b32abc",
+      "file": "streamer-mode-e7547aede694.zip",
+      "picture": "streamer-mode-930247265f7c.png"
+    }
+  ]
+}
